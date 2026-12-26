@@ -1,6 +1,10 @@
 {
   "pack": {
+    "description": "JR East E235 Series v1.9 - 9 formations for MTR 3.2.2",
     "pack_format": 15,
-    "description": "JR East E235 Series - 5 formations for MTR 3.2.2"
+    "supported_formats": {
+      "min_inclusive": 7,
+      "max_inclusive": 22
+    }
   }
 }

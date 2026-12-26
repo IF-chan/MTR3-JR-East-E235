@@ -3,7 +3,7 @@
 
 # 中文
 - **资源包发布于[Modrinth](https://modrinth.com/resourcepack/e235-series-train-mtr3)**
-- **本资源包为[[MTR4] JR東日本 E235系 | JR East E235 series](https://modrinth.com/resourcepack/mtr4-jr-e235-jr-east-e235-series)的MTR3移植版（基于1.7版本）**
+- **本资源包为[[MTR4] JR東日本 E235系 | JR East E235 series](https://modrinth.com/resourcepack/mtr4-jr-e235-jr-east-e235-series)的MTR3移植版（基于1.9版本）**
 - **如果你下载了该资源包，就代表你同意所有重要条款**
 - **本资源包与东日本旅客铁道（JR东日本）并无联系，也不是其官方制品**
 - **原作者: [zen_e217](https://modrinth.com/user/zen_e217)**
@@ -31,7 +31,7 @@
 
 # English
 - **Resource pack  is released on [Modrinth](https://modrinth.com/resourcepack/e235-series-train-mtr3)**
-- **This is a MTR3 port of [[MTR4] JR東日本 E235系 | JR East E235 series](https://modrinth.com/resourcepack/mtr4-jr-e235-jr-east-e235-series) based on version 1.7.**
+- **This is a MTR3 port of [[MTR4] JR東日本 E235系 | JR East E235 series](https://modrinth.com/resourcepack/mtr4-jr-e235-jr-east-e235-series) based on version 1.9.**
 - **If you download the resource pack,that means you agree all of the important terms.**
 - **This resource pack is not associated with, and is not an official product of East Japan Railway Company (JR East).**
 - **Original Creator: [zen_e217](https://modrinth.com/user/zen_e217)**
